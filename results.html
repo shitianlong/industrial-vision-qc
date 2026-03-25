@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>检测结果 - 工业视觉质检平台</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="主导航">
+        <div class="brand">
+          <span class="brand-logo">IV</span>
+          <span class="brand-name">Industrial Vision</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="upload.html">数据集上传</a></li>
+          <li><a href="results.html" class="active">检测结果</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <section class="results-section" aria-labelledby="results-title">
+        <h1 id="results-title">检测结果展示</h1>
+        <p class="results-desc">查看模型在工业样本上的检测结论与缺陷类型分布。</p>
+
+        <div class="results-panel" id="resultsPanel">
+          <div class="result-item">
+            <div class="result-image" role="img" aria-label="检测样本预览">Sample #001</div>
+            <div class="result-info">
+              <h2>样本：轴承外圈-001</h2>
+              <p>检测状态：已完成</p>
+              <div class="defect-types" aria-label="缺陷类型">
+                <span class="defect-tag">划痕</span>
+                <span class="defect-tag">污点</span>
+                <span class="defect-tag">轻微裂纹</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="model-download">
+            <div class="model-info">
+              <p>当前模型：`Qwen-VL`，可用于本地部署与离线检测。</p>
+              <p>模型大小：约 14 GB</p>
+              <p>模型格式：PyTorch / SafeTensors</p>
+              <p>使用说明：下载后可使用 Transformers 加载模型，结合视觉输入与缺陷检测提示词进行推理，并根据产线数据进行二次微调。</p>
+            </div>
+            <a class="download-btn" href="https://huggingface.co/Qwen/Qwen-VL" target="_blank" rel="noopener noreferrer">下载预训练模型</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 工业视觉质检平台 - 保留所有权利</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

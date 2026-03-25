@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>数据集上传 - 工业视觉质检平台</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="主导航">
+        <div class="brand">
+          <span class="brand-logo">IV</span>
+          <span class="brand-name">Industrial Vision</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">首页</a></li>
+          <li><a href="upload.html" class="active">数据集上传</a></li>
+          <li><a href="results.html">检测结果</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <section class="upload-section" aria-labelledby="upload-title">
+        <h1 id="upload-title">数据集上传</h1>
+        <p class="upload-desc">
+          上传用于工业视觉质检的数据图片，系统将用于后续训练与检测验证。
+        </p>
+
+        <div class="upload-panel">
+          <div class="file-type-note" role="note">
+            文件类型说明：仅限 JPG / PNG 图片格式
+          </div>
+
+          <label class="upload-dropzone" for="datasetFiles">
+            <span class="dropzone-title">拖拽图片到此处或点击选择文件</span>
+            <span class="dropzone-subtitle">支持批量上传，建议单次不超过 200 张</span>
+          </label>
+          <input id="datasetFiles" class="upload-input" type="file" accept=".jpg,.jpeg,.png,image/jpeg,image/png" multiple />
+
+          <div id="uploadError" class="upload-error" aria-live="polite"></div>
+
+          <div id="thumbnailList" class="thumbnail-grid" aria-live="polite"></div>
+
+          <div class="upload-actions">
+            <button id="startUploadBtn" type="button" class="upload-btn">开始上传</button>
+          </div>
+
+          <div class="progress-wrap" aria-live="polite">
+            <label class="progress-label" for="uploadProgressBar">上传进度</label>
+            <progress id="uploadProgressBar" class="upload-progress-bar" value="0" max="100">0%</progress>
+            <span id="uploadProgressPercent" class="progress-percent">0%</span>
+          </div>
+
+          <div class="upload-progress" aria-live="polite">
+            上传进度：等待选择文件...
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 工业视觉质检平台 - 保留所有权利</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
